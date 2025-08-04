@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wishlist | ShopMaster</title>
+  <link rel="stylesheet" href="css/base/reset.css" />
+  <link rel="stylesheet" href="css/base/variables.css" />
+  <link rel="stylesheet" href="css/pages/wishlist.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <div id="header-container"></div>
+
+  <main class="wishlist-section">
+    <h1>❤️ Your Wishlist</h1>
+    <div id="wishlistItems"></div>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <!-- ✅ Scripts in correct order -->
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/storage.js"></script>
+  <script src="js/pages/wishlist.js"></script>
+
+  <script>
+    fetch("components/header.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("header-container").innerHTML = data);
+    
+    fetch("components/footer.html")
+      .then(res => res.text())
+      .then(data => document.getElementById("footer-container").innerHTML = data);
+  </script>
+</body>
+</html>

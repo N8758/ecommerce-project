@@ -1,0 +1,53 @@
+/* Navbar, Buttons, Cards, Footer, Modals */
+
+#header-container {
+  background-color: #111;
+  padding: 14px 24px;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.header-nav a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.header-nav a:hover {
+  color: #00c1a5;
+}
+
+.header-nav .logo {
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-right: auto;
+  color: #00c1a5;
+}
+
+.footer {
+  background-color: var(--color-bg-alt);
+  padding: var(--space-lg);
+  color: var(--color-text-secondary);
+  text-align: center;
+  border-top: 1px solid var(--color-border);
+  font-size: var(--font-sm);
+}
+
+.modal {
+  background: rgba(0, 0, 0, 0.85);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  color: var(--color-text-primary);
+  max-width: 500px;
+  margin: 2rem auto;
+  box-shadow: 0 0 30px rgba(0,0,0,0.8);
+}

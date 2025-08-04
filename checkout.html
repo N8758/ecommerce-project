@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout | ShopMaster</title>
+  <link rel="stylesheet" href="css/base/reset.css" />
+  <link rel="stylesheet" href="css/base/variables.css" />
+  <link rel="stylesheet" href="css/pages/checkout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+
+  <div id="header-container"></div>
+
+  <main class="checkout-form">
+    <h1>✅ Checkout</h1>
+    <input type="text" id="name" placeholder="Full Name" required />
+    <input type="email" id="email" placeholder="Email Address" required />
+    <textarea id="address" placeholder="Shipping Address" required></textarea>
+    <button id="checkoutBtn" class="btn primary">Place Order</button>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="js/core/storage.js"></script>
+  <script src="js/pages/checkout.js"></script>
+  <script>
+    fetch("components/header.html").then(res => res.text()).then(data => {
+      document.getElementById("header-container").innerHTML = data;
+    });
+    fetch("components/footer.html").then(res => res.text()).then(data => {
+      document.getElementById("footer-container").innerHTML = data;
+    });
+  </script>
+</body>
+</html>
